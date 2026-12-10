@@ -1,5 +1,6 @@
 import Hero from "@/components/sections/Hero";
 import Experience from "@/components/sections/Experience";
+import Education from "@/components/sections/Education";
 import StoryTimeline from "@/components/sections/StoryTimeline";
 import CaseStudyMorphedStudios from "@/components/sections/CaseStudyMorphedStudios";
 import CaseStudyShineora from "@/components/sections/CaseStudyShineora";
@@ -16,6 +17,7 @@ export default function Home() {
     <main className="flex min-h-screen flex-col items-center justify-start overflow-clip">
       <Hero />
       <Experience />
+      <Education />
       <StoryTimeline />
       <CaseStudyMorphedStudios />
       <CaseStudyShineora />

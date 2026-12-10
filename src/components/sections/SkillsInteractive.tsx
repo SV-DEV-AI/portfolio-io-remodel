@@ -9,12 +9,41 @@ const skillsData = [
     id: "languages",
     title: "Programming Languages",
     icon: <Code2 className="w-6 h-6 md:w-8 md:h-8" />,
-    description: "Core languages for building robust software applications.",
+    description: "Core languages for building robust software, ML pipelines, and database-backed systems.",
     skills: [
-      { name: "Java", projects: [] },
-      { name: "JavaScript", projects: [] },
+      { name: "Python", projects: ["BeeSkilled", "ITC Limited"] },
+      { name: "Java", projects: ["DSA"] },
       { name: "TypeScript", projects: ["Shineora", "Portfolio", "Elize"] },
-      { name: "SQL", projects: [] }
+      { name: "JavaScript", projects: ["Morphed Studios", "Shineora"] },
+      { name: "SQL", projects: ["Database Engineering"] }
+    ]
+  },
+  {
+    id: "ai",
+    title: "AI, ML & Data Automation",
+    icon: <BrainCircuit className="w-6 h-6 md:w-8 md:h-8" />,
+    description: "Engineering predictive ML workflows, LLM agents, and automated business KPI pipelines.",
+    skills: [
+      { name: "Machine Learning", projects: ["BeeSkilled", "ITC Limited"] },
+      { name: "Predictive Analytics & KPI Scoring", projects: ["ITC Limited", "BeeSkilled"] },
+      { name: "Feature Engineering", projects: ["BeeSkilled"] },
+      { name: "Generative AI", projects: ["Elize"] },
+      { name: "Prompt Engineering", projects: ["Elize"] },
+      { name: "n8n Workflows", projects: ["Elize"] },
+      { name: "Excel Data Pipelines", projects: ["ITC Limited"] }
+    ]
+  },
+  {
+    id: "backend",
+    title: "Backend, Databases & Systems",
+    icon: <Database className="w-6 h-6 md:w-8 md:h-8" />,
+    description: "Architecting indexed databases, scalable system designs, and reliable API integrations.",
+    skills: [
+      { name: "Database Engineering", projects: ["SRMIST", "Shineora"] },
+      { name: "Database Indexing", projects: ["Systems"] },
+      { name: "Systems Design", projects: ["Architecture"] },
+      { name: "Firebase & Firestore", projects: ["Shineora"] },
+      { name: "REST APIs", projects: ["Shineora", "Elize"] }
     ]
   },
   {
@@ -25,43 +54,21 @@ const skillsData = [
     skills: [
       { name: "React.js", projects: ["Shineora", "Portfolio"] },
       { name: "Next.js", projects: ["Shineora", "Portfolio"] },
-      { name: "HTML5", projects: ["Portfolio"] },
-      { name: "CSS3", projects: [] },
+      { name: "HTML5 & CSS3", projects: ["Morphed Studios", "Portfolio"] },
       { name: "Tailwind CSS", projects: ["Shineora", "Portfolio"] }
     ]
   },
   {
-    id: "backend",
-    title: "Backend & Databases",
-    icon: <Database className="w-6 h-6 md:w-8 md:h-8" />,
-    description: "Building scalable APIs and managing robust data architectures.",
-    skills: [
-      { name: "Firebase", projects: ["Shineora"] },
-      { name: "Firestore", projects: ["Shineora"] },
-      { name: "REST APIs", projects: ["Shineora", "Elize"] }
-    ]
-  },
-  {
-    id: "ai",
-    title: "AI & Automation",
-    icon: <BrainCircuit className="w-6 h-6 md:w-8 md:h-8" />,
-    description: "Integrating intelligent capabilities into applications through advanced models.",
-    skills: [
-      { name: "Generative AI", projects: ["Elize"] },
-      { name: "Prompt Engineering", projects: ["Elize"] },
-      { name: "n8n", projects: ["Elize"] }
-    ]
-  },
-  {
     id: "deployment",
-    title: "Tools & Deployment",
+    title: "Cloud, Tools & Deployment",
     icon: <Rocket className="w-6 h-6 md:w-8 md:h-8" />,
-    description: "Ensuring applications are delivered securely, reliably, and globally.",
+    description: "Shipping, monitoring, and scaling applications across cloud and edge infrastructure.",
     skills: [
-      { name: "Git", projects: [] },
-      { name: "GitHub", projects: [] },
+      { name: "AWS Data Analytics", projects: ["AWS"] },
+      { name: "Git & GitHub", projects: ["All Projects"] },
       { name: "Vercel", projects: ["Shineora", "Portfolio"] },
-      { name: "Postman", projects: [] }
+      { name: "Postman", projects: ["REST APIs"] },
+      { name: "WordPress", projects: ["Web"] }
     ]
   }
 ];

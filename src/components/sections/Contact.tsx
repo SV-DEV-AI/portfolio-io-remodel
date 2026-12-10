@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Mail, GitBranch, Network, ArrowUpRight, Code2, Globe, FileText } from "lucide-react";
+import { Mail, GitBranch, Network, ArrowUpRight, Code2, FileText, Phone } from "lucide-react";
 
 import MagneticButton from "@/components/ui/MagneticButton";
 
@@ -16,7 +16,13 @@ const links = [
     name: "Email",
     url: "mailto:sarthakv2005@gmail.com",
     icon: <Mail className="w-5 h-5" />,
-    handle: "Get in touch"
+    handle: "sarthakv2005@gmail.com"
+  },
+  {
+    name: "Phone",
+    url: "tel:+918318230102",
+    icon: <Phone className="w-5 h-5" />,
+    handle: "+91 83182 30102"
   },
   {
     name: "GitHub",
@@ -100,9 +106,10 @@ export default function Contact() {
         {/* Micro-stats */}
         <div className="flex flex-wrap justify-center gap-8 md:gap-16 border-t border-white/10 pt-12 w-full max-w-4xl mx-auto">
           {[
+            { label: "INTERNSHIPS", value: "3" },
             { label: "PRODUCTS SHIPPED", value: "128+" },
             { label: "CERTIFICATIONS", value: "7" },
-            { label: "CASE STUDIES", value: "2" }
+            { label: "CASE STUDIES", value: "3" }
           ].map((stat, i) => (
             <div key={i} className="flex flex-col items-center gap-2">
               <span className="text-3xl md:text-4xl font-bold text-white tracking-tighter">{stat.value}</span>
@@ -123,12 +130,12 @@ export default function Contact() {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-status-success opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-status-success"></span>
             </span>
-            <span>Open to internships — Summer 2026</span>
+            <span>Open to internships — Summer 2027 (SWE • AI/ML • Data)</span>
           </div>
         </div>
         
         <div className="flex flex-col md:flex-row items-center gap-2 md:gap-6 text-sm text-muted-foreground font-light">
-          <span>Lucknow, India (GMT +5:30)</span>
+          <span>Greater Delhi Area / Kolkata, India (GMT +5:30)</span>
           <span className="hidden md:inline text-white/20">•</span>
           <button onClick={scrollToTop} className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background hover:text-white transition-colors flex items-center gap-1">
             Back to top <ArrowUpRight className="w-3 h-3 -rotate-45" />

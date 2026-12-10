@@ -7,19 +7,25 @@ import { MessageSquare, X, Send, Bot, User } from "lucide-react";
 type Message = { id: string; role: "user" | "ai"; text: string };
 
 const CURATED_KNOWLEDGE: Record<string, string> = {
-  "shineora": "Shineora is a premium luxury e-commerce platform I built from scratch using Next.js, Tailwind, and headless APIs. My role was Lead Developer, focusing on sub-second page loads and seamless mobile UX.",
-  "elize": "Elize is an AI-powered academic assistant I developed. It connects Telegram with n8n workflows and LLMs to provide students with 24/7 personalized, stateful support.",
-  "technologies": "My core stack revolves around Next.js, TypeScript, and Tailwind CSS for the frontend, with Node.js and SQL on the backend. For AI and automation, I heavily use n8n, OpenAI APIs, and Telegram Bot integrations.",
-  "certifications": "I hold professional credentials from IBM (Generative AI), AWS (Data Analytics), NVIDIA (Networking), and HackerRank (Java), along with corporate simulations from Tata, British Airways, and Siemens.",
-  "default": "I'm a static AI assistant trained on Sarthak's portfolio. Try asking me about 'Shineora', 'Elize', 'technologies', or 'certifications'!"
+  "itc": "Currently, I'm a Trade Marketing & Distribution Intern at ITC Limited (Kolkata), engineering an automated AI-driven KPI scoring and analytics model plus management-ready Excel reporting pipelines.",
+  "beeskilled": "At BeeSkilled (Oct–Nov 2026), I completed a 6-week intensive Machine Learning & AI internship building end-to-end supervised and unsupervised ML workflows in Python.",
+  "shineora": "Shineora is a full-stack e-commerce platform (shineora.in) I built during my Web Development internship at Shineora Arts and Jewels Pvt Ltd (Aug–Dec 2025), using Next.js, TypeScript, Tailwind, and Firebase.",
+  "elize": "Elize is an AI-powered academic assistant I developed. It connects Telegram with n8n automation workflows and LLMs to provide students with 24/7 personalized, stateful support.",
+  "technologies": "My stack spans Python, Java, TypeScript, and SQL; Machine Learning, Generative AI, and n8n; Next.js, React, Firebase, and Database Engineering/Indexing; plus AWS Data Analytics and Vercel.",
+  "certifications": "I hold 7 certifications across IBM (Generative AI), AWS (Data Analytics), NVIDIA (Networking), Fundamentals of Database Engineering, Game Design, and WordPress — and I'm a Participant in Destination Dr. Reddy's 3.0 (Engineering Track).",
+  "education": "I'm a 3rd-year B.Tech Computer Engineering student at SRM Institute of Science & Technology (2024–2028), and completed Class X & XII at City Montessori School, Lucknow. I'm actively seeking Summer 2027 SWE, AI/ML, or Data Engineering internships!",
+  "default": "I'm Sarthak's AI clone. Ask me about 'ITC Limited', 'BeeSkilled', 'Shineora', 'Elize', 'tech stack', 'certifications', or 'education'!"
 };
 
 function getResponse(query: string): string {
   const q = query.toLowerCase();
+  if (q.includes("itc") || q.includes("kpi") || q.includes("current")) return CURATED_KNOWLEDGE["itc"];
+  if (q.includes("beeskilled") || q.includes("ml") || q.includes("machine learning")) return CURATED_KNOWLEDGE["beeskilled"];
   if (q.includes("shineora")) return CURATED_KNOWLEDGE["shineora"];
   if (q.includes("elize")) return CURATED_KNOWLEDGE["elize"];
-  if (q.includes("tech") || q.includes("stack") || q.includes("use")) return CURATED_KNOWLEDGE["technologies"];
-  if (q.includes("cert") || q.includes("credential")) return CURATED_KNOWLEDGE["certifications"];
+  if (q.includes("tech") || q.includes("stack") || q.includes("use") || q.includes("skill")) return CURATED_KNOWLEDGE["technologies"];
+  if (q.includes("cert") || q.includes("credential") || q.includes("award") || q.includes("dr. reddy")) return CURATED_KNOWLEDGE["certifications"];
+  if (q.includes("edu") || q.includes("srm") || q.includes("college") || q.includes("2027") || q.includes("intern")) return CURATED_KNOWLEDGE["education"];
   return CURATED_KNOWLEDGE["default"];
 }
 
@@ -131,7 +137,7 @@ export default function MiniAIAssistant() {
                 </button>
               </form>
               <div className="flex gap-2 mt-2 px-2 overflow-x-auto scrollbar-hide">
-                 {["What is Shineora?", "Tech stack?", "Elize?"].map(suggestion => (
+                 {["ITC Limited?", "BeeSkilled?", "Education?", "Tech stack?"].map(suggestion => (
                    <button 
                      key={suggestion} 
                      onClick={() => setInput(suggestion)}

@@ -4,9 +4,10 @@ import { motion } from "framer-motion";
 import { Activity } from "lucide-react";
 
 const currentFocus = [
-  "Shineora V2 (Beta Q3)",
-  "AI Shopping Assistant (Prototyping)",
-  "Elize Platform (Active)"
+  "ITC Limited — AI KPI Scoring Model",
+  "Elize Platform (Active)",
+  "Shineora V2 & AI Assistant",
+  "Seeking Summer 2027 SWE / AI-ML / Data Internships"
 ];
 
 export default function CurrentlyBuilding() {
